@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>إسلام ناجي نعمان | محامي ابتدائي</title>
+    <meta name="description" content="الدفاع عن حقوقك بخبرة وثقة. الأستاذ إسلام ناجي محامي ابتدائي مقيد بنقابة المحامين بدمياط." />
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              navy: {
+                DEFAULT: '#0B1C2D',
+                light: '#162b42'
+              },
+              gold: {
+                DEFAULT: '#C6A75E',
+                hover: '#B39652'
+              }
+            },
+            fontFamily: {
+              cairo: ['Cairo', 'sans-serif'],
+            },
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Cairo', sans-serif;
+        scroll-behavior: smooth;
+        background-color: #f8fafc;
+      }
+      .glass-effect {
+        background: rgba(11, 28, 45, 0.95);
+        backdrop-filter: blur(8px);
+      }
+      .gradient-overlay {
+        background: linear-gradient(to bottom, rgba(11, 28, 45, 0.85), rgba(11, 28, 45, 0.95));
+      }
+      ::selection {
+        background-color: #C6A75E;
+        color: white;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.575.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
